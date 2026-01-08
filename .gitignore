@@ -1,0 +1,5 @@
+.savegame
+*.WAD
+game
+*.map
+build
