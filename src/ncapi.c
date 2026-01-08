@@ -24,8 +24,8 @@ struct notcurses *init() {
     selected_blit = NCBLIT_PIXEL;
   }
   if (nc == NULL) return NULL;
-  int code = notcurses_mice_enable(nc, NCMICE_MOVE_EVENT | NCMICE_BUTTON_EVENT);
-  if (code == -1) return NULL;
+  //int code = notcurses_mice_enable(nc, NCMICE_MOVE_EVENT | NCMICE_BUTTON_EVENT);
+  //if (code == -1) return NULL;
   return nc;
 }
 
